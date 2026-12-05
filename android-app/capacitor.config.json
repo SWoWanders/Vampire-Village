@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.vampirevillage",
+  "appName": "Vampire Village",
+  "webDir": "www",
+  "backgroundColor": "#0F0F23",
+  "android": {
+    "allowMixedContent": false
+  }
+}
